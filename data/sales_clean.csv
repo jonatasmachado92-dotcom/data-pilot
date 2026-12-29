@@ -1,0 +1,12 @@
+order_id;date;customer_id;city;category;quantity;unit_price;status;revenue
+1001;2026-01-05;C01;Blumenau;Eletronicos;1;1200,0;concluido;1200,0
+1002;2026-01-12;C02;Joinville;Moveis;2;450,5;concluido;901,0
+1003;2026-01-18;C01;Blumenau;Acessorios;3;85,0;concluido;255,0
+1004;2026-01-25;C03;Gaspar;Eletronicos;1;2100,0;cancelado;2100,0
+1005;2026-02-03;C04;Florianopolis;Moveis;1;890,0;concluido;890,0
+1006;2026-02-14;C02;Joinville;Acessorios;4;60,0;concluido;240,0
+1007;2026-02-22;C05;Itajai;Eletronicos;2;950,0;concluido;1900,0
+1008;2026-03-04;C06;Gaspar;Moveis;1;1350,0;concluido;1350,0
+1009;2026-03-11;C03;Gaspar;Acessorios;5;45,0;concluido;225,0
+1010;2026-03-19;C07;Balneario Camboriu;Eletronicos;1;1800,0;cancelado;1800,0
+1011;2026-03-27;C04;Florianopolis;Eletronicos;1;1500,0;concluido;1500,0
